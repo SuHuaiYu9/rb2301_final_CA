@@ -148,6 +148,9 @@ At most 5 pages. Parts: **Code explanation** (main logic and organisation, to ea
 - **AI declaration facts given to the user:** `blocked()` was replaced by `free_distance()` (feasibility = best lane's free distance >= 10 cm + `wall_gap`). Claude wrote the NumPy version of `free_distance()` (steps x points table, `np.any`/`np.argmax`) and vectorised `scan_to_points()` (Jetson fix). The 2D simulator was built by AI, which also ran the tests and analysed the results behind Table 2. Lane shifts came from Claude's reference code.
 - **Code:** the repo's `obstacle_course_reactive.py` = the cleaned version minus its top docstring (uncommitted on the user's machine).
 
+- **Final state (2026-11-15):** the report (cover + 5 pages) is final and names `obstacle_course.py`. The submitted code is `obstacle_course.py`, identical to the cleaned graded-run code plus an overview comment block; `obstacle_course_reactive.py` and `obstacle_course2.py` are deleted. `./fp.sh` runs `ros2 run rb2301_fp obstacle_course`; the user doesn't care about the dangling `setup.py` entries.
+- **AI declaration:** it covers consulting/debugging, NumPy in `free_distance`/`scan_to_points`, the code comments, and the 2D simulator plus Table 2. **The user decided not to mention AI help with the report text or figures** ("i rewrote most of it myself"). Closed; don't raise it again.
+
 ### G. Waiting on the user / next steps
 1. **The user sends:**
    - run facts: times, trap placements, notes per run;
