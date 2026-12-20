@@ -6,6 +6,8 @@ This ROS 2 controller guides an omnidirectional robot through a zigzag corridor,
 
 *Run 3, traced from video. After circling in a dead end (5), the robot moved left as the revisit penalty grew and found the doorway (7).*
 
+https://github.com/user-attachments/assets/39814a2e-61b2-4764-86f6-dc2958f6b3c4
+
 ## How it works
 
 I designed the [direction scoring function and sideways clearance checks](src/rb2301_fp/rb2301_fp/obstacle_course_reactive.py#L540-L641) for the reactive controller.
